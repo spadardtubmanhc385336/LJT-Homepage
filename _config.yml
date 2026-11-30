@@ -15,7 +15,6 @@ name                     : &name "Junteng Liu"
 description              : &description "Junteng Liu's academic portfolio"
 url                      : https://spadardtubmanhc385336.github.io # The base hostname & protocol for your site
 baseurl                  : "/LJT-Homepage" # the subpath of your site
-epository                : "spadardtubmanhc385336/LJT-Homepage"
 repository               : "spadardtubmanhc385336/LJT-Homepage"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
@@ -300,7 +299,7 @@ sass:
 permalink: /:categories/:title/
 # paginate: 5 # amount of posts to show
 # paginate_path: /page:num/
-timezone: Etc/UTC # https://en.wikipedia.org/wiki/List_of_tz_database_time_timezone
+timezone: Etc/UTC # https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
 
 
 # Plugins
@@ -323,9 +322,6 @@ whitelist:
 
 
 # Archives
-#  Type
-#  - GitHub Pages compatible archive pages built with Liquid ~>
-#  - Jekyll Archives plugin archive pages ~>
 category_archive:
   type: liquid
   path: /categories/
